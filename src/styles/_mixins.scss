@@ -1,5 +1,5 @@
 // Header text shadows
-@function nav-text-shadow($color: rgba(#000000, 0.72)) {
+@function nav-text-shadow($color: rgba(#000000, 0.64)) {
 	@return 0 2px 4px $color;
 }
 
