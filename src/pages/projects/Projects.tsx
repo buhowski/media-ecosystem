@@ -11,7 +11,7 @@ const Projects = () => {
 		<div className='wrapper wrapper--projects'>
 			<PageHelmet metaTags={portfolioMetaTags} />
 
-			<h1 className='base-title h1'>Selected Projects</h1>
+			<h1 className='base-title h1'>Projects</h1>
 
 			<p className='base-desc'>Frontend & UI engineering</p>
 

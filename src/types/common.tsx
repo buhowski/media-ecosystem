@@ -3,7 +3,7 @@
 export const LANGUAGES = ['ua', 'en', 'ru'] as const;
 export type LanguageCode = (typeof LANGUAGES)[number];
 
-// Map frontend codes to correct HTML lang
+// Map codes to correct HTML lang
 export const htmlLangMap: Record<LanguageCode, string> = {
 	en: 'en',
 	ru: 'ru',

@@ -9,7 +9,7 @@ import {
 
 import { website } from '../../../components/metaTagsBasic';
 
-// Map frontend codes to URL prefixes
+// Map codes to URL prefixes
 const LANGUAGES_MAP: Record<LanguageCode, string> = {
 	en: '/en',
 	ru: '/ru',

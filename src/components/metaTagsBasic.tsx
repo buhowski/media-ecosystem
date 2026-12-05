@@ -62,7 +62,7 @@ export const portfolioMetaTags = generatePageMeta({
 });
 
 export const cvMetaTags = generatePageMeta({
-	title: ` Resume — ${authorPseudo} — Frontend Developer`,
+	title: ` Resume — ${authorName} — Frontend Developer`,
 	description:
 		'Architect of a countercultural ecosystem. Developing an alternative operating system for reality through Gonzo Journalism, Cinema, GameDev & Tech.',
 	path: '/cv',
