@@ -4,7 +4,7 @@
       d="M 9.52 6.13 L 2.3 12.2 L 9.52 18.27"
       fill="none"
       stroke="currentColor"
-      stroke-width="2.4"
+      stroke-width="2.5"
       stroke-linejoin="round">
     </path>
   </g>
@@ -34,12 +34,12 @@
     <circle cx="144.35" cy="3.22" r="1.65"></circle>
   </g>
   <g class="logo-link__tag">
-    <path d="M 160.98 -0.4 L 163.53 -0.4 L 155.77 22.0 L 153.22 22.0 Z"></path>
+    <path d="M 160.93 -0.4 L 163.58 -0.4 L 155.82 22.0 L 153.17 22.0 Z"></path>
     <path
       d="M 167.78 6.13 L 175.0 12.2 L 167.78 18.27"
       fill="none"
       stroke="currentColor"
-      stroke-width="2.4"
+      stroke-width="2.5"
       stroke-linejoin="round">
     </path>
   </g>

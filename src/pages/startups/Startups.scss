@@ -364,7 +364,7 @@
 
 		&:active {
 			@include hover-text-link;
-			transform: scale(0.9);
+			transform: var(--active-scale);
 		}
 
 		// icon for links
@@ -474,7 +474,7 @@
 
 	&:active {
 		@include btn-more_hover;
-		transform: scale(0.85);
+		transform: var(--active-scale);
 	}
 }
 
@@ -779,7 +779,7 @@
 
 	&:active {
 		@include slider-arrows-hover;
-		transform: scale(0.8);
+		transform: var(--active-scale);
 	}
 
 	&-next {

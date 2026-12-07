@@ -45,7 +45,7 @@ $social-size: 60px;
 		}
 
 		&:active {
-			transform: scale(0.8);
+			transform: var(--active-scale);
 		}
 	}
 

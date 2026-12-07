@@ -17,6 +17,8 @@ $deep-shd: #060412;
 	--startup-nav-posX: 79px;
 	--startup-nav-posY: 25px;
 
+	--active-scale: scale(0.9);
+
 	// RESPONSIVE VARS
 	@include tabletBig {
 		--startup-nav-rad: 8px;

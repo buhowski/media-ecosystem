@@ -49,7 +49,7 @@
 		}
 
 		&:active {
-			transform: scale(0.9);
+			transform: var(--active-scale);
 		}
 
 		svg {

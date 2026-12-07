@@ -111,6 +111,19 @@ const App = () => {
 		};
 	}, [pathKey]);
 
+	// Prevent space focus when navigate
+	useEffect(() => {
+		const handleMouseDown = (e: MouseEvent) => {
+			const target = e.target as HTMLElement | null;
+			if (target?.closest('a, button')) {
+				e.preventDefault();
+			}
+		};
+
+		document.addEventListener('mousedown', handleMouseDown);
+		return () => document.removeEventListener('mousedown', handleMouseDown);
+	}, []);
+
 	// SPECIAL APPS
 	if (isCVPage) return <CVPage />;
 	if (isEmailPage) return <EmailApp />;

@@ -59,7 +59,7 @@
 		letter-spacing: 1px;
 		font-size: 17px;
 		font-weight: 600;
-		gap: 22px;
+		gap: 20px;
 		padding: 12px 21px 9px;
 		@include bg-gradient;
 		color: $nav-title;
@@ -93,11 +93,11 @@
 			color: $light-color;
 
 			@include tabletBig {
-				transform: scale(0.8);
+				transform: var(--active-scale);
 			}
 
 			.toc-title {
-				transform: scale(0.9);
+				transform: var(--active-scale);
 			}
 		}
 
@@ -345,7 +345,7 @@
 		}
 
 		&:active {
-			transform: scale(0.9);
+			transform: var(--active-scale);
 		}
 	}
 }

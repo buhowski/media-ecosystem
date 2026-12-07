@@ -79,7 +79,7 @@ $lang-radius: 100px;
 			background-color: rgba($bg-active-lang, 0.45);
 
 			span {
-				transform: scale(0.8);
+				transform: var(--active-scale);
 			}
 		}
 
