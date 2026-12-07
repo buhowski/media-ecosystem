@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="1.07 -0.4 175.13 22.43">
   <g class="logo-link__tag">
     <path
-      d="M 8.6 6.9 L 2.3 12.2 L 8.6 17.5"
+      d="M 9.52 6.13 L 2.3 12.2 L 9.52 18.27"
       fill="none"
       stroke="currentColor"
       stroke-width="2.4"
-      stroke-linecap="round"
       stroke-linejoin="round">
     </path>
   </g>
@@ -37,11 +36,10 @@
   <g class="logo-link__tag">
     <path d="M 160.98 -0.4 L 163.53 -0.4 L 155.77 22.0 L 153.22 22.0 Z"></path>
     <path
-      d="M 168.7 6.9 L 175.0 12.2 L 168.7 17.5"
+      d="M 167.78 6.13 L 175.0 12.2 L 167.78 18.27"
       fill="none"
       stroke="currentColor"
       stroke-width="2.4"
-      stroke-linecap="round"
       stroke-linejoin="round">
     </path>
   </g>
