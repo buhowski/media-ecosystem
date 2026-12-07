@@ -207,7 +207,7 @@ export default function DrawCanvas() {
 					ref={illustrationRef}
 					className='illustrationImage'
 					src={illustrationSrc || undefined}
-					alt='Hand-drawn digital portrait of Olexander Tsiomakh (Олександр Цьомах), also known as Olexander Buhowski (Олександр Буховскі) — Explorer, Developer, Storyteller, Narrative Designer.'
+					alt='Hand-drawn digital portrait of Olexander Tsiomakh (Olexander Buhowski) — Explorer, Developer, Creator.'
 				/>
 			</div>
 		</div>

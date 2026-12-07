@@ -25,7 +25,7 @@
 
 	&.is-open {
 		.table-content__btn {
-			h3,
+			.toc-title,
 			mark {
 				opacity: 0.4;
 			}
@@ -33,7 +33,7 @@
 			@include tabletBig {
 				opacity: 0.86;
 
-				h3,
+				.toc-title,
 				mark {
 					opacity: 1;
 				}
@@ -45,7 +45,7 @@
 		}
 	}
 
-	h3 {
+	.toc-title {
 		text-transform: uppercase;
 		transition: transform $transition-s;
 	}
@@ -80,7 +80,7 @@
 			right: var(--startup-nav-posX);
 			z-index: 100;
 
-			> h3 {
+			> .toc-title {
 				display: none;
 			}
 		}
@@ -96,7 +96,7 @@
 				transform: scale(0.8);
 			}
 
-			h3 {
+			.toc-title {
 				transform: scale(0.9);
 			}
 		}

@@ -20,7 +20,13 @@ const Projects = () => {
 					<div className='project' key={i}>
 						<div className='project__inner'>
 							<a className='project-link' href={url} target='_blank' rel='noopener noreferrer'>
-								<img className='project-link__img' src={img} alt={alt} />
+								<img
+									className='project-link__img'
+									src={img}
+									alt={alt}
+									loading='lazy'
+									decoding='async'
+								/>
 							</a>
 
 							<div className='project-description' ref={(el) => (descriptionRefs.current[i] = el)}>
@@ -32,10 +38,10 @@ const Projects = () => {
 										className='project-description__header'
 									>
 										{name && (
-											<p className='project-description__name'>
+											<h2 className='project-description__name'>
 												{name}
-												<span>_</span>
-											</p>
+												<span aria-hidden='true'>_</span>
+											</h2>
 										)}
 
 										{year && <p className='project-description__year'>{year}</p>}

@@ -21,7 +21,7 @@ const projectsData = [
 		description:
 			'Cross-industry startups. Modular SPA with animated routing. Multilingual Markdown rendering with dynamic table of contents. Interactive Canvas 2D brush-reveal effects. Cloudflare Functions. UI/UX design.',
 		skills: ['React', 'TypeScript', 'Canvas API', 'SCSS', 'i18n', 'PWA', 'Cloudflare', 'UI/UX'],
-		alt: 'Media Ecosystem startup homepage by Olexander Buhowski - Another Dimension Universe Vision, React TypeScript frontend developer portfolio, UI UX web design, PWA, SEO optimization, custom web development showcase',
+		alt: 'Media Ecosystem startup concept preview — Another Dimension Universe Vision by Olexander Buhowski',
 	},
 
 	{
@@ -41,7 +41,7 @@ const projectsData = [
 			'SEO',
 			'Pages CMS',
 		],
-		alt: 'Business website for an automotive car repair service in Lviv, Ukraine. Animated interactive web design using Astro, TypeScript, SCSS, Pages CMS for frontend developer portfolio project, custom web development showcase by Olexander Buhowski',
+		alt: 'Automotive Service (STO Porshen) car repair website preview in Lviv, Ukraine',
 	},
 
 	{
@@ -52,7 +52,7 @@ const projectsData = [
 		description:
 			'Custom WordPress theme. Conversion-focused UI/UX. Responsive layouts and PHP development.',
 		skills: ['JavaScript', 'SCSS', 'WordPress', 'PHP'],
-		alt: 'Looking for trusted estate agents in Saddleworth? We are passionate about property and providing a tailored solution to selling your home.',
+		alt: 'West Riding estate agents website preview featuring Saddleworth property listings',
 	},
 
 	{
@@ -63,7 +63,7 @@ const projectsData = [
 		description:
 			'Custom WordPress theme. Conversion-focused UI/UX. Responsive layouts and PHP development.',
 		skills: ['JavaScript', 'SCSS', 'WordPress', 'PHP'],
-		alt: 'Taylors Estate Agents, specialising in residential sales, lettings in Stourbridge, Kingswinford, Halesowen, Sedgley, Brierley Hill, Bearwood West Midland.',
+		alt: 'Taylors Estate Agents website preview for residential sales and lettings in West Midlands',
 	},
 
 	{
@@ -74,7 +74,7 @@ const projectsData = [
 		description:
 			'Custom WordPress theme. Conversion-focused UI/UX. Responsive layouts and PHP development.',
 		skills: ['JavaScript', 'SCSS', 'WordPress', 'PHP'],
-		alt: 'Homes By Victoria real estate e-commerce website homepage - custom WordPress web development, SCSS PHP UI UX design, frontend portfolio project by Olexander Buhowski',
+		alt: 'Homes By Victoria real estate website homepage preview',
 	},
 
 	{
@@ -85,7 +85,7 @@ const projectsData = [
 		description:
 			'Custom WordPress theme. Conversion-focused UI/UX. Responsive layouts and PHP development.',
 		skills: ['JavaScript', 'SCSS', 'WordPress', 'PHP'],
-		alt: 'Mark Buchanan property e-commerce website - WordPress PHP custom web development, responsive UI UX design, real estate frontend portfolio project by Olexander Buhowski',
+		alt: 'Mark Buchanan Property real estate website homepage preview',
 	},
 
 	{
@@ -96,7 +96,7 @@ const projectsData = [
 		description:
 			'Custom WordPress e-commerce theme. Pixel-perfect responsive UI. Barba.js page transitions. GSAP ScrollTrigger animations.',
 		skills: ['JavaScript', 'Barba.js', 'GSAP', 'SCSS', 'WordPress'],
-		alt: 'Bentley and Skinner luxury jewelry e-commerce website - custom WordPress web design, GSAP Barba.js smooth page transitions, frontend developer portfolio showcase by Olexander Buhowski',
+		alt: 'Bentley & Skinner luxury jewelry e-commerce website preview',
 	},
 
 	{
@@ -107,7 +107,7 @@ const projectsData = [
 		description:
 			'Custom WordPress e-commerce theme. Pixel-perfect responsive UI. GSAP ScrollTrigger animations.',
 		skills: ['JavaScript', 'GSAP', 'SCSS', 'WordPress'],
-		alt: 'Faber Books publisher e-commerce website homepage - pixel perfect WordPress web development, GSAP animations, responsive UI UX design, frontend portfolio project by Olexander Buhowski',
+		alt: 'Faber Books publishing e-commerce website homepage preview',
 	},
 
 	{
@@ -118,7 +118,7 @@ const projectsData = [
 		description:
 			'Refactored legacy codebase. Interactive water ripple effects. JavaScript animations.',
 		skills: ['jQuery', 'WebGL', 'JavaScript', 'SCSS'],
-		alt: 'H2O Luxembourg property e-commerce website - WordPress PHP custom web development, responsive UI UX design, real estate frontend portfolio project by Olexander Buhowski',
+		alt: 'H2O Luxembourg real estate website preview with interactive water effects',
 	},
 ];
 

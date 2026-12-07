@@ -142,7 +142,7 @@ const App = () => {
 				{/* ANIMATED PAGES */}
 				<TransitionGroup component={null}>
 					<CSSTransition key={pathKey} classNames='slide' timeout={NEXT_PAGE_TIME} unmountOnExit>
-						<div
+						<main
 							id='page'
 							className='page'
 							style={
@@ -173,7 +173,7 @@ const App = () => {
 									<Route path='/:lang/*' element={<StartupWrapperSeo />} />
 								</Routes>
 							</div>
-						</div>
+						</main>
 					</CSSTransition>
 				</TransitionGroup>
 			</div>

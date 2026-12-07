@@ -36,13 +36,9 @@ const TableOfContent: React.FC<TocProps> = ({
 		<p className='toc-message'>
 			<span>Oops</span>
 			<span className='toc-message__text'>content not found</span>
-			<span
-				className='toc-message__btn'
-				// onClick={() => window.location.reload()}
-				onClick={handleRetry}
-			>
+			<button type='button' className='toc-message__btn' onClick={handleRetry}>
 				Wake up neo
-			</span>
+			</button>
 		</p>
 	);
 
@@ -56,7 +52,7 @@ const TableOfContent: React.FC<TocProps> = ({
 		setListHeight(isTocOpen ? innerRef.current.scrollHeight + extraHeight : 0);
 	}, [isTocOpen, headings, isLoadingContent, isTabletLarge]);
 
-	// Close TOC on outside click
+	// Close TOC on outside click or Escape key
 	useEffect(() => {
 		const handleClickOutside = (event: MouseEvent) => {
 			if (tocRef.current && !tocRef.current.contains(event.target as Node) && isTocOpen) {
@@ -64,9 +60,19 @@ const TableOfContent: React.FC<TocProps> = ({
 			}
 		};
 
-		document.addEventListener('mousedown', handleClickOutside);
+		const handleKeyDown = (event: KeyboardEvent) => {
+			if (event.key === 'Escape' && isTocOpen) {
+				setIsTocOpen(false);
+			}
+		};
 
-		return () => document.removeEventListener('mousedown', handleClickOutside);
+		document.addEventListener('mousedown', handleClickOutside);
+		document.addEventListener('keydown', handleKeyDown);
+
+		return () => {
+			document.removeEventListener('mousedown', handleClickOutside);
+			document.removeEventListener('keydown', handleKeyDown);
+		};
 	}, [isTocOpen]);
 
 	// Memoized TOC content
@@ -74,8 +80,10 @@ const TableOfContent: React.FC<TocProps> = ({
 		!isLoadingContent && headings.length > 0 ? (
 			headings.map((heading) => (
 				<button
+					type='button'
 					key={heading.id}
 					onClick={() => onSelectIndex(heading.id)}
+					aria-current={activeHeadingId === heading.id ? 'location' : undefined}
 					className={`h${heading.level}-toc-item ${activeHeadingId === heading.id ? 'is-active' : ''}`}
 				>
 					<span>{heading.text}</span>
@@ -92,12 +100,13 @@ const TableOfContent: React.FC<TocProps> = ({
 	return (
 		<div className={`table-content ${isTocOpen ? 'is-open' : ''}`} ref={tocRef}>
 			<button
+				type='button'
 				className='table-content__btn'
 				onClick={toggleToc}
 				aria-label={`${isTocOpen ? 'Close' : 'Open'} On This Page navigation`}
 				aria-expanded={isTocOpen}
 			>
-				<mark>
+				<mark aria-hidden='true'>
 					<span></span>
 					<span></span>
 					<span></span>
@@ -106,11 +115,11 @@ const TableOfContent: React.FC<TocProps> = ({
 					<span></span>
 				</mark>
 
-				<h3>{TOC_TITLE}</h3>
+				<span className='toc-title'>{TOC_TITLE}</span>
 			</button>
 
 			<div className='table-content__list' ref={listRef} style={{ height: `${listHeight}px` }}>
-				<h3 className='table-content__title'>{TOC_TITLE}</h3>
+				<p className='table-content__title toc-title'>{TOC_TITLE}</p>
 
 				<div
 					className='table-content__container'

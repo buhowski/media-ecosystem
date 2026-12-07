@@ -20,8 +20,8 @@ interface MobileMenuProps {
 
 const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, navItems }) => {
 	return (
-		<nav className={`mobile-menu ${isOpen ? 'open' : ''}`}>
-			<nav className='mobile-menu__content'>
+		<div className={`mobile-menu ${isOpen ? 'open' : ''}`} aria-hidden={!isOpen}>
+			<nav className='mobile-menu__content' aria-label='Mobile navigation'>
 				<div className='mobile-menu__inner'>
 					<ul className='mobile-nav'>{navItems}</ul>
 					<Socials
@@ -30,7 +30,7 @@ const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, navItems }) => {
 					/>
 				</div>
 			</nav>
-		</nav>
+		</div>
 	);
 };
 
@@ -82,7 +82,17 @@ const Header = () => {
 	useEffect(() => {
 		toggleScrollLock(menuOpen);
 
-		return () => toggleScrollLock(false);
+		if (!menuOpen) return () => toggleScrollLock(false);
+
+		const handleKeyDown = (e: KeyboardEvent) => {
+			if (e.key === 'Escape') setMenuOpen(false);
+		};
+		window.addEventListener('keydown', handleKeyDown);
+
+		return () => {
+			toggleScrollLock(false);
+			window.removeEventListener('keydown', handleKeyDown);
+		};
 	}, [menuOpen]);
 
 	useEffect(() => {
@@ -104,15 +114,21 @@ const Header = () => {
 						<>
 							<LogoNavLink />
 
-							<div className='mobile-menu-btn' onClick={toggleMenu}>
+							<button
+								type='button'
+								className='mobile-menu-btn'
+								onClick={toggleMenu}
+								aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+								aria-expanded={menuOpen}
+							>
 								{Array.from({ length: 6 }).map((_, i) => (
-									<span key={i} />
+									<span key={i} aria-hidden='true' />
 								))}
-							</div>
+							</button>
 						</>
 					) : (
 						<>
-							<nav className='header-nav header-nav--desktop'>
+							<nav className='header-nav header-nav--desktop' aria-label='Main navigation'>
 								<LogoNavLink />
 
 								<ul className='header-nav__list'>{navLinkItems}</ul>

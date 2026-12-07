@@ -5,6 +5,8 @@
 	--border: 1px solid #{rgba($nav-title, 0.26)};
 }
 
+$transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
+
 .projects-container {
 	padding-top: 50px;
 	padding-bottom: 120px;
@@ -25,8 +27,8 @@
 	border-radius: var(--radius);
 	box-shadow: 0 12px 46px rgba(#000000, 0.44);
 	transition:
-		transform $transition-l cubic-bezier(0.2, 0.75, 0.25, 1),
-		box-shadow $transition-l cubic-bezier(0.2, 0.75, 0.25, 1);
+		transform $transition-l $transition-function,
+		box-shadow $transition-l $transition-function;
 
 	&:hover {
 		z-index: 2;
@@ -160,8 +162,8 @@
 		transform: translateY(calc(100% - 67px));
 		border-top: var(--border);
 		transition:
-			transform $transition-l cubic-bezier(0.2, 0.75, 0.25, 1),
-			border-color $transition-l cubic-bezier(0.2, 0.75, 0.25, 1);
+			transform $transition-l $transition-function,
+			border-color $transition-l $transition-function;
 
 		@include tabletSmall {
 			position: relative;
@@ -320,18 +322,12 @@
 				color $transition-s,
 				transform $transition-s;
 
-			&:hover,
-			&:focus-visible {
+			&:hover {
 				transform: translateY(-4px);
 				border-color: rgba($link-color, 0.72);
 				background-color: rgba($link-color, 0.18);
 				box-shadow: 0 0 0 3px rgba($link-color, 0.08);
 				color: $light-color;
-			}
-
-			&:focus-visible {
-				outline: 2px solid $blue-light;
-				outline-offset: 3px;
 			}
 		}
 	}

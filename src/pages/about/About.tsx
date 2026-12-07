@@ -11,7 +11,7 @@ const About = () => {
 	const useTablet = useTabletQuery();
 	const [active, setActive] = useState('');
 
-	const addActiveClass = (e: React.MouseEvent) => {
+	const addActiveClass = (e: React.SyntheticEvent<HTMLElement>) => {
 		const hoveredItemId = e.currentTarget.id;
 
 		if (active === hoveredItemId) {
@@ -34,19 +34,22 @@ const About = () => {
 					<img
 						className='about-info__img'
 						src={basePhoto}
-						alt='Portrait of Olexander Tsiomakh (Олександр Цьомах), also known as Olexander Buhowski (Олександр Буховскі) — Explorer, Developer, Storyteller, Narrative Designer.'
+						alt='Portrait of Olexander Tsiomakh (Olexander Buhowski) with interactive story hotspots.'
 					/>
 				</div>
 
 				{dotsData.map(({ classItem, title, titleSub, img }, index) => {
 					return (
 						<div className={`about-item ${classItem}`} key={index}>
-							<div
+							<button
+								type='button'
 								id={classItem}
 								onMouseEnter={!useTablet ? addActiveClass : undefined}
 								onClick={addActiveClass}
+								aria-label={titleSub ? `${titleSub} ${title}` : title}
+								aria-expanded={active === classItem}
 								className={`ball ${active === classItem ? ' active' : ''}`}
-							></div>
+							></button>
 
 							<div className='show'>
 								<p className='title'>

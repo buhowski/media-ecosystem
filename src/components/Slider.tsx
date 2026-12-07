@@ -46,15 +46,22 @@ const VideoPreview: React.FC<VideoPreviewProps> = ({
 	onClick,
 	onLoad,
 }) => (
-	<div className='video-preview' onClick={onClick}>
-		{itemPoster && <img src={itemPoster} alt={itemAlt} onLoad={onLoad} />}
+	<button
+		type='button'
+		className='video-preview'
+		onClick={onClick}
+		aria-label={itemCaption ? `Play video: ${itemCaption}` : 'Play video'}
+	>
+		{itemPoster && (
+			<img src={itemPoster} alt={itemAlt} onLoad={onLoad} loading='lazy' decoding='async' />
+		)}
 
-		<p className='video-preview__title'>{itemCaption}</p>
+		<span className='video-preview__title'>{itemCaption}</span>
 
-		<div className='video-preview__svg'>
-			<PlayIcon aria-hidden='true' />
-		</div>
-	</div>
+		<span className='video-preview__svg' aria-hidden='true'>
+			<PlayIcon />
+		</span>
+	</button>
 );
 
 const Slider: React.FC<SliderProps> = ({ slides }) => {
@@ -230,6 +237,8 @@ const Slider: React.FC<SliderProps> = ({ slides }) => {
 										src={currentSlide.itemSrc}
 										alt={currentSlide.itemAlt}
 										onLoad={handleContentLoad}
+										loading='lazy'
+										decoding='async'
 									/>
 
 									{currentSlide.putImgTitle && (
