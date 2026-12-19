@@ -33,6 +33,10 @@
 		transform: scale(0.95);
 	}
 
+	@include tablet {
+		width: 198px;
+	}
+
 	svg {
 		width: 100%;
 		height: auto;
@@ -72,7 +76,7 @@
 
 	@include tablet {
 		margin-right: 0;
-		margin-bottom: 40px;
+		margin-bottom: 32px;
 	}
 
 	&:last-child {
@@ -138,17 +142,16 @@
 		}
 
 		.nav-link {
-			min-width: 215px;
-			padding-block: 15px;
+			min-width: 208px;
+			padding-block: 14px;
 			background: $bg-darker;
 			border: $bdr-darkest;
 			box-shadow: 0 2px 3px rgba(#000000, 0.4);
-
+			border-radius: 100px;
 			transition:
 				border-color 0.25s,
 				background-color 0.25s,
 				transform 0.25s;
-			border-radius: 100px;
 
 			&:active {
 				transform: var(--active-scale);
