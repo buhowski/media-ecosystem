@@ -1,12 +1,18 @@
 @import '../../styles/variables.scss';
 
-$social-size: 60px;
+:root {
+	--social-size: 60px;
+
+	@include mobile {
+		--social-size: 56px;
+	}
+}
 
 .contact-menu {
 	display: flex;
-	gap: 18px;
+	gap: 20px;
 
-	@include tabletBig {
+	@include mobile {
 		gap: 16px;
 	}
 
@@ -16,15 +22,16 @@ $social-size: 60px;
 		align-items: center;
 		justify-content: center;
 		flex-shrink: 0;
-		width: $social-size;
-		height: $social-size;
+		width: var(--social-size);
+		height: var(--social-size);
 		border-radius: 50%;
 		position: relative;
 		background-color: $bg-darker;
 		color: $body-color;
 		box-shadow:
-			0 1px 1px 1px rgba(#000000, 0.48),
-			0 -1px 1px 0 rgba(#ffffff, 0.09);
+			0 2px 6px rgba(#000000, 0.34),
+			inset 0 -1px 0 rgba(#000000, 0.54),
+			inset 0 1px 0 rgba(#ffffff, 0.09);
 		transition: transform $transition-s;
 		will-change: transform;
 
@@ -48,8 +55,12 @@ $social-size: 60px;
 
 	// .contact-menu__icon
 	&__icon {
-		display: block;
-		width: 25px;
+		display: flex;
+		width: 24px;
+
+		@include mobile {
+			width: 22px;
+		}
 	}
 
 	svg {
