@@ -365,7 +365,7 @@
 
 		&:active {
 			@include hover-text-link;
-			transform: var(--active-scale);
+			@include active-press;
 		}
 
 		// icon for links
@@ -475,7 +475,7 @@
 
 	&:active {
 		@include btn-more_hover;
-		transform: var(--active-scale);
+		@include active-press;
 	}
 }
 
@@ -575,8 +575,8 @@
 	video {
 		object-position: center;
 		object-fit: cover;
+		width: 100%;
 		height: 100%;
-		transform: scale(1);
 		border: none;
 	}
 
@@ -780,7 +780,7 @@
 
 	&:active {
 		@include slider-arrows-hover;
-		transform: var(--active-scale);
+		@include active-press;
 	}
 
 	&-next {

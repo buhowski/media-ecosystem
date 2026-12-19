@@ -1,10 +1,10 @@
-// Lang bar
 $bg-lang-top: #b8b8c1;
 $bg-lang-bottom: #8e8e9a;
-$color-lang: #1e1c26;
-$color-active-lang: #eee9ff;
-$bg-active-lang: #4a3d62;
-$lang-btn-width: 42px;
+$color-lang: #17161e;
+$color-active-lang: #f1edff;
+$bg-active-lang: #43375a;
+$bg-active-lang-top: #4f4169;
+$bg-active-lang-bottom: #382e4c;
 $lang-radius: 100px;
 
 .language-bar__inner,
@@ -19,10 +19,13 @@ $lang-radius: 100px;
 	// .language-bar__inner
 	&__inner {
 		width: max-content;
-		border-radius: 100px;
+		border-radius: $lang-radius;
 		padding: 2px;
 		@include bg-gradient($deg-x, $bg-lang-top, $bg-lang-bottom);
-		box-shadow: var(--box-shd-main);
+		box-shadow:
+			var(--box-shd-main),
+			inset 0 1px 0 rgba(#ffffff, 0.22),
+			inset 0 -1px 2px rgba(#000000, 0.22);
 		color: $color-lang;
 		overflow: hidden;
 	}
@@ -33,6 +36,7 @@ $lang-radius: 100px;
 	font-family: $font-primary;
 	margin: auto;
 	font-size: 14px;
+	letter-spacing: 0.06em;
 	border-radius: $lang-radius;
 	position: relative;
 	z-index: 12;
@@ -45,24 +49,22 @@ $lang-radius: 100px;
 		top: 0;
 		left: 0;
 		height: 100%;
-		background-color: $bg-active-lang;
+		background: linear-gradient(180deg, $bg-active-lang-top 0%, $bg-active-lang-bottom 100%);
 		border-radius: $lang-radius;
-		// Fallbacks
-		width: $lang-btn-width;
-
-		//  Dynamic with JS
-		width: var(--indicator-width, $lang-btn-width);
+		box-shadow:
+			inset 0 1px 0 rgba(#ffffff, 0.2),
+			0 2px 8px rgba(#161224, 0.38);
+		width: var(--indicator-width, 52px);
 		transform: translateX(var(--indicator-x, 0));
-		transition: transform $transition-s;
+		transition:
+			transform $transition-s cubic-bezier(0.22, 1, 0.36, 1),
+			width $transition-s cubic-bezier(0.22, 1, 0.36, 1);
 	}
 
-	// .idea-lang__btn
 	&__btn {
-		width: $lang-btn-width;
-		padding: 14px 10px 13px;
+		padding: 12px 17px 11px;
 		line-height: 1;
-		font-weight: bold;
-
+		font-weight: 600;
 		transition:
 			color $transition-s,
 			transform $transition-s,
@@ -71,16 +73,22 @@ $lang-radius: 100px;
 
 		@include desktop-hover {
 			&:not(.active) {
-				background-color: rgba($bg-active-lang, 0.45);
+				background-color: rgba($bg-active-lang, 0.18);
 			}
 		}
 
 		&:active {
-			background-color: rgba($bg-active-lang, 0.45);
+			background-color: rgba($bg-active-lang, 0.3);
+			box-shadow: inset 0 1px 3px rgba(#161224, 0.35);
 
 			span {
-				transform: var(--active-scale);
+				@include active-press(1.5px);
 			}
+		}
+
+		&:focus-visible {
+			outline: 2px solid rgba($blue-light, 0.75);
+			outline-offset: 2px;
 		}
 
 		&.active {

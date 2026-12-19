@@ -49,7 +49,7 @@
 		}
 
 		&:active {
-			transform: var(--active-scale);
+			@include active-press;
 		}
 	}
 

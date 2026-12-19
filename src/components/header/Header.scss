@@ -30,7 +30,7 @@
 	transition: transform $transition-s;
 
 	&:active {
-		transform: scale(0.95);
+		@include active-press;
 	}
 
 	@include tablet {
@@ -98,7 +98,7 @@
 	}
 
 	&:active span {
-		transform: var(--active-scale);
+		@include active-press;
 	}
 }
 
@@ -154,7 +154,7 @@
 				transform 0.25s;
 
 			&:active {
-				transform: var(--active-scale);
+				@include active-press;
 			}
 
 			&:after {

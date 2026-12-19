@@ -93,11 +93,11 @@
 			color: $light-color;
 
 			@include tabletBig {
-				transform: var(--active-scale);
+				@include active-press;
 			}
 
 			.toc-title {
-				transform: var(--active-scale);
+				@include active-press;
 			}
 		}
 
@@ -345,7 +345,7 @@
 		}
 
 		&:active {
-			transform: var(--active-scale);
+			@include active-press;
 		}
 	}
 }
