@@ -56,6 +56,7 @@ $lang-radius: 100px;
 			width $transition-s cubic-bezier(0.22, 1, 0.36, 1);
 	}
 
+	// .idea-lang__btn
 	&__btn {
 		padding: 13px 18px 12px;
 		line-height: 1;
@@ -70,12 +71,12 @@ $lang-radius: 100px;
 
 		@include desktop-hover {
 			&:not(.active) {
-				background-color: rgba($bg-active-lang, 0.18);
+				background-color: rgba($bg-active-lang, 0.36);
 			}
 		}
 
 		&:active {
-			background-color: rgba($bg-active-lang, 0.35);
+			background-color: rgba($bg-active-lang, 0.36);
 			box-shadow: inset 0 1px 3px rgba(#161224, 0.35);
 
 			span {
