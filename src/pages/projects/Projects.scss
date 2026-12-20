@@ -86,7 +86,7 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 		left: 5px;
 		width: calc(100% - 10px);
 		height: calc(100% - 10px);
-		background: linear-gradient(135deg, rgba($blue-light, 0.69), rgba($blue-deep, 0.88));
+		background: linear-gradient(145deg, rgba($blue-light, 0.88), rgba($blue-deep, 0.9));
 		border-radius: var(--radius);
 		transition:
 			transform $transition-l,

@@ -7,11 +7,6 @@
 	display: flex;
 	align-items: center;
 	overflow: hidden;
-	height: 90px;
-
-	@include tablet {
-		height: 80px;
-	}
 
 	.wrapper {
 		padding-block: 18px;
@@ -85,12 +80,45 @@
 }
 
 .nav-link {
-	@include navLink;
-
 	font-size: 23px;
+	line-height: 24px;
 	letter-spacing: 4px;
+	padding: 16px 30px;
+	padding-left: 34px;
 	font-family: $LouisGeorgeCafBold;
 	text-shadow: nav-text-shadow();
+	position: relative;
+	white-space: nowrap;
+	font-family: $LouisGeorgeCafBold;
+	text-align: center;
+	overflow: hidden;
+	z-index: 1;
+
+	&:after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		clip-path: inset(calc(100% - 2px) 0 0 0);
+		background: $main-gradient;
+		background-size: 200% 100%;
+		background-position: 100% 0;
+		z-index: -1;
+		transition:
+			clip-path $transition-s,
+			height $transition-s,
+			background-size $transition-s,
+			background-position $transition-s,
+			transform $transition-s;
+	}
+
+	&.active,
+	&:hover {
+		&:after {
+			background-size: 100% 100%;
+			background-position: 0 0;
+			clip-path: inset(0 0 0 0);
+		}
+	}
 
 	span {
 		display: block;
@@ -143,15 +171,14 @@
 
 		.nav-link {
 			min-width: 215px;
-			padding-block: 14px;
 			background: $bg-darker;
 			border: $bdr-darkest;
 			box-shadow: 0 2px 3px rgba(#000000, 0.4);
 			border-radius: 100px;
 			transition:
-				border-color 0.25s,
-				background-color 0.25s,
-				transform 0.25s;
+				border-color $transition-s,
+				background-color $transition-s,
+				transform $transition-s;
 
 			&:active {
 				@include active-press;
@@ -159,9 +186,10 @@
 
 			&:after {
 				transform: scale(0);
-				height: 100%;
-				width: 100%;
 				border-radius: 100px;
+				clip-path: none;
+				background-size: 100% 100%;
+				background-position: 0 0;
 			}
 
 			&.active {

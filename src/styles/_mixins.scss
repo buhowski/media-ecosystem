@@ -125,40 +125,6 @@ $burger-transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 	}
 }
 
-// Header Links
-@mixin navLink {
-	position: relative;
-	white-space: nowrap;
-	font-family: $LouisGeorgeCafBold;
-	padding: 13px 28px;
-	padding-left: 32px;
-	text-align: center;
-	letter-spacing: 3px;
-	overflow: hidden;
-	z-index: 1;
-
-	&:after {
-		content: '';
-		position: absolute;
-		display: block;
-		left: 0;
-		bottom: 0;
-		width: 100%;
-		height: 2px;
-		background-color: $blue-main;
-		z-index: -1;
-		transition: 0.25s;
-	}
-
-	&.active,
-	&:hover {
-		&:after {
-			box-shadow: $box-shadow-main;
-			height: 100%;
-		}
-	}
-}
-
 // TEXT DATA DARK DESIGN
 
 // Text Link Hover

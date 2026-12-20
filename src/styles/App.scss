@@ -8,40 +8,25 @@
 
 $start-height: 16px;
 
-@keyframes transitionCurtain {
+@keyframes routeTransition {
 	0% {
-		clip-path: inset(calc(100% - #{$start-height}) 50% 0 50% round 100px);
-		background-position:
-			40% 35%,
-			50% 50%;
-		animation-timing-function: cubic-bezier(0.55, 0, 0.2, 1);
+		clip-path: inset(calc(100% - $start-height) 50% 0 50% round 99px);
+		animation-timing-function: cubic-bezier(0.45, 0, 0.7, 0.64);
 	}
 	30% {
-		clip-path: inset(calc(100% - #{$start-height}) 0 0 0 round 0px);
-		background-position:
-			28% 24%,
-			36% 36%;
-		animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
+		clip-path: inset(calc(100% - $start-height) 0 0 0 round 0px);
+		animation-timing-function: cubic-bezier(0.3, 0.35, 0.25, 1);
 	}
 	68% {
 		clip-path: inset(0 0 0 0 round 0px);
-		background-position:
-			12% 10%,
-			16% 16%;
-		animation-timing-function: linear;
+		animation-timing-function: ease;
 	}
 	70% {
 		clip-path: inset(0 0 0 0 round 0px);
-		background-position:
-			11% 9%,
-			15% 15%;
-		animation-timing-function: cubic-bezier(0.65, 0, 0.2, 1);
+		animation-timing-function: cubic-bezier(0.7, 0, 0.1, 1);
 	}
 	100% {
 		clip-path: inset(0 0 100% 0 round 0px);
-		background-position:
-			0% 0%,
-			0% 0%;
 	}
 }
 
@@ -62,9 +47,15 @@ $start-height: 16px;
 	left: 0;
 	width: 100%;
 	min-height: 100dvh;
+	padding-top: calc(var(--header-height) - 1px);
 	background-color: $bg-main;
 	opacity: 1;
 	transition: opacity 0s linear var(--next-page-ratio);
+
+	// .page--startup
+	&--startup {
+		padding-top: calc(var(--nav-height) - 1px);
+	}
 
 	&.slide-exit {
 		opacity: 0;
@@ -72,7 +63,7 @@ $start-height: 16px;
 
 	&.slide-enter {
 		&:after {
-			animation: transitionCurtain var(--next-page-time) linear forwards;
+			animation: routeTransition var(--next-page-time) linear forwards;
 		}
 
 		.page-container {
@@ -86,25 +77,14 @@ $start-height: 16px;
 		position: fixed;
 		inset: 0;
 		z-index: 1000;
-		background-image:
-			radial-gradient(
-				ellipse 40% 46% at 22% 18%,
-				rgba($blue-light, 0.28) 0%,
-				rgba($blue-light, 0.06) 40%,
-				transparent 68%
-			),
-			linear-gradient(
-				135deg,
-				mix($blue-deep, $blue-main, 25%) 0%,
-				$blue-deep 44%,
-				$blue-darkest 100%
-			);
-		background-size: 180% 180%;
-		clip-path: inset(100% 50% 0 50% round 100px);
 		pointer-events: none;
+		clip-path: inset(calc(100% - $start-height) 50% 0 50% round 99px);
+		background:
+			radial-gradient(ellipse at 50% 50%, rgba($blue-light, 0.26) 0%, transparent 50%),
+			linear-gradient(145deg, $blue-main 0%, $blue-deep 100%);
 
 		// Debug overlay
 		// clip-path: inset(0 0 0 0);
-		// background-position: 50% 50%;
+		// animation: routeTransition 1s linear forwards infinite;
 	}
 }

@@ -35,7 +35,6 @@ const App = () => {
 	const [showPreloader, setShowPreloader] = useState(true);
 	const [delayedStartupEntry, setDelayedStartupEntry] = useState<PageProps | null>(null);
 	const [delayedPathKey, setDelayedPathKey] = useState<string>('');
-	const [navHeight, setNavHeight] = useState(0);
 	const [isStartupNavActive, setIsStartupNavActive] = useState(false);
 	const [isStartupReady, setIsStartupReady] = useState(isStartupPage);
 
@@ -77,10 +76,23 @@ const App = () => {
 
 	// NAV HEIGHT OBSERVER
 	useEffect(() => {
-		if (!navRef.current) return;
-		const observer = new ResizeObserver(() => setNavHeight(navRef.current!.offsetHeight));
-		observer.observe(navRef.current);
-		setNavHeight(navRef.current.offsetHeight);
+		const navEl = navRef.current;
+		if (!navEl) return;
+
+		const headerEl = navEl.querySelector<HTMLElement>('.header');
+
+		const updateHeights = () => {
+			if (headerEl) {
+				document.documentElement.style.setProperty('--header-height', `${headerEl.offsetHeight}px`);
+			}
+			document.documentElement.style.setProperty('--nav-height', `${navEl.offsetHeight}px`);
+		};
+
+		const observer = new ResizeObserver(updateHeights);
+		observer.observe(navEl);
+		if (headerEl) observer.observe(headerEl);
+		updateHeights();
+
 		return () => observer.disconnect();
 	}, []);
 
@@ -157,10 +169,9 @@ const App = () => {
 					<CSSTransition key={pathKey} classNames='slide' timeout={NEXT_PAGE_TIME} unmountOnExit>
 						<main
 							id='page'
-							className='page'
+							className={`page ${isStartupPage ? 'page--startup' : ''}`}
 							style={
 								{
-									paddingTop: `${navHeight - 1}px`,
 									'--next-page-time': `${NEXT_PAGE_TIME}ms`,
 									'--next-page-ratio': `${NEXT_PAGE_RATIO}ms`,
 								} as React.CSSProperties
