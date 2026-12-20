@@ -152,12 +152,6 @@ canvas {
 	}
 }
 
-.drawCanvas,
-.drawCanvas::before,
-.drawCanvas canvas {
-	will-change: transform;
-}
-
 .drawCanvas {
 	background-size: cover;
 	background-repeat: no-repeat;
@@ -175,6 +169,7 @@ canvas {
 		height: 100%;
 		background: inherit;
 		z-index: -1;
+		will-change: transform;
 		pointer-events: none;
 		filter: drop-shadow(0 -4px 12px rgba(#000000, 0.25));
 

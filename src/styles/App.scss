@@ -6,45 +6,53 @@
 @import '../styles/animation';
 @import '../styles/CVPage';
 
-$start-height: 20px;
+$start-height: 16px;
 
-@keyframes transitionReload {
+@keyframes transitionCurtain {
 	0% {
-		width: 0;
-		height: $start-height;
-		bottom: 0;
+		clip-path: inset(calc(100% - #{$start-height}) 50% 0 50% round 100px);
+		background-position:
+			40% 35%,
+			50% 50%;
+		animation-timing-function: cubic-bezier(0.55, 0, 0.2, 1);
 	}
 	30% {
-		width: 100%;
-		height: $start-height;
-		bottom: 0;
+		clip-path: inset(calc(100% - #{$start-height}) 0 0 0 round 0px);
+		background-position:
+			28% 24%,
+			36% 36%;
+		animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
+	}
+	68% {
+		clip-path: inset(0 0 0 0 round 0px);
+		background-position:
+			12% 10%,
+			16% 16%;
+		animation-timing-function: linear;
 	}
 	70% {
-		width: 100%;
-		height: 100%;
-		bottom: 0;
+		clip-path: inset(0 0 0 0 round 0px);
+		background-position:
+			11% 9%,
+			15% 15%;
+		animation-timing-function: cubic-bezier(0.65, 0, 0.2, 1);
 	}
 	100% {
-		width: 100%;
-		height: 100%;
-		bottom: 100%;
+		clip-path: inset(0 0 100% 0 round 0px);
+		background-position:
+			0% 0%,
+			0% 0%;
 	}
 }
 
-.is-locked body {
-	position: fixed;
-	top: 0;
-	left: 0;
-}
-
-.page:after {
-	will-change: transform, width, height, bottom;
-}
-
-.application {
-	&:has(.slide-enter) {
-		pointer-events: none;
-		touch-action: none;
+@keyframes pageFadeReveal {
+	0%,
+	70% {
+		opacity: 0;
+		animation-timing-function: cubic-bezier(0.33, 1, 0.68, 1);
+	}
+	100% {
+		opacity: 1;
 	}
 }
 
@@ -56,26 +64,7 @@ $start-height: 20px;
 	min-height: 100dvh;
 	background-color: $bg-main;
 	opacity: 1;
-	transition: opacity 0.2s linear calc(var(--next-page-ratio) - 0.1s);
-
-	&:after {
-		content: '';
-		display: block;
-		transform: translateX(-50%);
-		position: fixed;
-		width: 0;
-		height: 0;
-		bottom: 0;
-		left: 50%;
-		z-index: 1000;
-		background-color: $blue-main;
-		background: $transition-gradient;
-		overflow: hidden;
-
-		// Debugging styles
-		// width: 100%;
-		// height: 90%;
-	}
+	transition: opacity 0s linear var(--next-page-ratio);
 
 	&.slide-exit {
 		opacity: 0;
@@ -83,7 +72,39 @@ $start-height: 20px;
 
 	&.slide-enter {
 		&:after {
-			animation: transitionReload var(--next-page-time) cubic-bezier(0.76, 0, 0.24, 1) forwards;
+			animation: transitionCurtain var(--next-page-time) linear forwards;
 		}
+
+		.page-container {
+			animation: pageFadeReveal var(--next-page-time) both;
+		}
+	}
+
+	&:after {
+		content: '';
+		display: block;
+		position: fixed;
+		inset: 0;
+		z-index: 1000;
+		background-image:
+			radial-gradient(
+				ellipse 40% 46% at 22% 18%,
+				rgba($blue-light, 0.28) 0%,
+				rgba($blue-light, 0.06) 40%,
+				transparent 68%
+			),
+			linear-gradient(
+				135deg,
+				mix($blue-deep, $blue-main, 25%) 0%,
+				$blue-deep 44%,
+				$blue-darkest 100%
+			);
+		background-size: 180% 180%;
+		clip-path: inset(100% 50% 0 50% round 100px);
+		pointer-events: none;
+
+		// Debug overlay
+		// clip-path: inset(0 0 0 0);
+		// background-position: 50% 50%;
 	}
 }

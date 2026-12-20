@@ -22,10 +22,6 @@ $nav-top: 2px;
 	}
 }
 
-.startup-nav__wrapper {
-	will-change: transform;
-}
-
 // ROUTING FIX
 .startup-actions {
 	position: relative;
@@ -199,7 +195,7 @@ $nav-top: 2px;
 	}
 
 	@include tabletSmall {
-		margin-top: 52px;
+		margin-top: 50px;
 		margin-bottom: 16px;
 	}
 

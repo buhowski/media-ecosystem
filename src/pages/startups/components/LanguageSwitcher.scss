@@ -7,11 +7,6 @@ $bg-active-lang-top: #4f4169;
 $bg-active-lang-bottom: #382e4c;
 $lang-radius: 100px;
 
-.language-bar__inner,
-.idea-lang::before {
-	will-change: transform;
-}
-
 .language-bar {
 	display: flex;
 	justify-content: center;

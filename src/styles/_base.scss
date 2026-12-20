@@ -24,6 +24,19 @@ body {
 	isolation: isolate;
 }
 
+.is-locked body {
+	position: fixed;
+	top: 0;
+	left: 0;
+}
+
+.application {
+	&:has(.slide-enter) {
+		pointer-events: none;
+		touch-action: none;
+	}
+}
+
 .wrapper {
 	margin: 0 auto;
 	max-width: 1600px;

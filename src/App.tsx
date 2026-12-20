@@ -16,7 +16,7 @@ import { normalizePath } from './pages/startups/helpers/metaHelper';
 import { PageProps } from './types/common';
 
 export const NEXT_PAGE_TIME = 1000;
-export const NEXT_PAGE_RATIO = 700;
+export const NEXT_PAGE_RATIO = 690;
 
 const App = () => {
 	const location = useLocation();
