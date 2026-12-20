@@ -19,8 +19,8 @@ $lang-radius: 100px;
 		@include bg-gradient($deg-x, $bg-lang-top, $bg-lang-bottom);
 		box-shadow:
 			var(--box-shd-main),
-			inset 0 1px 0 rgba(#ffffff, 0.22),
-			inset 0 -1px 2px rgba(#000000, 0.22);
+			inset 1px 1px 0 rgba(#ffffff, 0.18),
+			inset -1px -1px 2px rgba(#000000, 0.28);
 		color: $color-lang;
 		overflow: hidden;
 	}
@@ -35,7 +35,6 @@ $lang-radius: 100px;
 	border-radius: $lang-radius;
 	position: relative;
 	z-index: 12;
-	gap: 2px;
 
 	&::before {
 		content: '';
@@ -44,11 +43,12 @@ $lang-radius: 100px;
 		top: 0;
 		left: 0;
 		height: 100%;
-		background: linear-gradient(180deg, $bg-active-lang-top 0%, $bg-active-lang-bottom 100%);
+		background: linear-gradient(175deg, $bg-active-lang-top 10%, $bg-active-lang-bottom 100%);
 		border-radius: $lang-radius;
 		box-shadow:
-			inset 0 1px 0 rgba(#ffffff, 0.2),
-			0 2px 8px rgba(#161224, 0.38);
+			inset 0 1px 2px rgba(#ffffff, 0.24),
+			1px 2px 8px rgba(#161224, 0.32);
+
 		width: var(--indicator-width, 52px);
 		transform: translateX(var(--indicator-x, 0));
 		transition:
@@ -57,14 +57,16 @@ $lang-radius: 100px;
 	}
 
 	&__btn {
-		padding: 12px 17px 11px;
+		padding: 13px 18px 12px;
 		line-height: 1;
+		letter-spacing: 0.6px;
 		font-weight: 600;
+		border-radius: $lang-radius;
+		text-transform: uppercase;
 		transition:
 			color $transition-s,
 			transform $transition-s,
 			background-color $transition-s;
-		border-radius: $lang-radius;
 
 		@include desktop-hover {
 			&:not(.active) {
@@ -73,27 +75,24 @@ $lang-radius: 100px;
 		}
 
 		&:active {
-			background-color: rgba($bg-active-lang, 0.3);
+			background-color: rgba($bg-active-lang, 0.35);
 			box-shadow: inset 0 1px 3px rgba(#161224, 0.35);
 
 			span {
-				@include active-press(1.5px);
+				@include active-press();
 			}
-		}
-
-		&:focus-visible {
-			outline: 2px solid rgba($blue-light, 0.75);
-			outline-offset: 2px;
 		}
 
 		&.active {
 			color: $color-active-lang;
 			pointer-events: none;
 			text-shadow: nav-text-shadow();
+			font-weight: bold;
 		}
 
 		span {
 			display: block;
+			min-width: 22px;
 			transition: transform $transition-s;
 		}
 	}
