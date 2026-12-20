@@ -4,7 +4,7 @@
 }
 
 // Header text shadows
-@function nav-text-shadow($x: 0, $y: 2px, $blur: 2px, $color: rgba(#000000, 0.52)) {
+@function nav-text-shadow($x: 0, $y: 2px, $blur: 2px, $color: rgba(#000000, 0.58)) {
 	@return $x $y $blur $color;
 }
 
