@@ -20,8 +20,8 @@
 }
 
 .logo-link {
-	padding: 15px 0;
-	width: 205px;
+	padding: 14px 0;
+	width: 240px;
 	transition: transform $transition-s;
 
 	&:active {
@@ -29,13 +29,13 @@
 	}
 
 	@include tablet {
-		width: 200px;
+		width: 220px;
 	}
 
 	svg {
 		width: 100%;
 		height: auto;
-		filter: drop-shadow(nav-text-shadow());
+		// filter: drop-shadow(nav-text-shadow());
 	}
 
 	&__tag {
