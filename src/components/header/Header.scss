@@ -21,7 +21,7 @@
 
 .logo-link {
 	padding: 15px 0;
-	width: 200px;
+	width: 205px;
 	transition: transform $transition-s;
 
 	&:active {
@@ -29,7 +29,7 @@
 	}
 
 	@include tablet {
-		width: 198px;
+		width: 200px;
 	}
 
 	svg {
