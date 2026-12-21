@@ -4,7 +4,7 @@
 }
 
 // Header text shadows
-@function nav-text-shadow($x: 0, $y: 2px, $blur: 2px, $color: rgba(#000000, 0.58)) {
+@function nav-text-shadow($x: 0, $y: 2px, $blur: 2px, $color: rgba(#000000, 0.56)) {
 	@return $x $y $blur $color;
 }
 
@@ -47,7 +47,7 @@ $burger-transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 		border-bottom: $border-width solid $color;
 		opacity: 1;
 		transform: rotate(0deg);
-		box-shadow: nav-text-shadow($color: rgba(#000000, 0.34));
+		box-shadow: nav-text-shadow($color: rgba(#000000, 0.3));
 		transition:
 			transform $burger-transition,
 			left $burger-transition,

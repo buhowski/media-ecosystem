@@ -257,7 +257,7 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 			padding-right: var(--rightSpace);
 			margin-right: calc(var(--rightSpace) * -1);
 			overflow-y: auto;
-			overscroll-behavior: contain;
+			// overscroll-behavior: contain;
 
 			@include tabletSmall {
 				overflow-y: visible;

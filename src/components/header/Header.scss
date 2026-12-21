@@ -29,13 +29,13 @@
 	}
 
 	@include tablet {
-		width: 220px;
+		width: 218px;
 	}
 
 	svg {
 		width: 100%;
 		height: auto;
-		// filter: drop-shadow(nav-text-shadow());
+		filter: drop-shadow(nav-text-shadow());
 	}
 
 	&__tag {
@@ -59,23 +59,18 @@
 		display: flex;
 		justify-content: space-between;
 		margin-left: auto;
+		gap: 36px 75px;
 	}
 }
 
 .nav-item {
-	margin-right: 75px;
 	display: flex;
 	justify-content: center;
 	text-align: center;
 	position: relative;
 
 	@include tablet {
-		margin-right: 0;
 		margin-bottom: 36px;
-	}
-
-	&:last-child {
-		margin-right: 0;
 	}
 }
 
@@ -87,24 +82,25 @@
 	padding-left: 34px;
 	font-family: $LouisGeorgeCafBold;
 	text-shadow: nav-text-shadow();
-	position: relative;
 	white-space: nowrap;
 	font-family: $LouisGeorgeCafBold;
 	text-align: center;
-	overflow: hidden;
+	position: relative;
 	z-index: 1;
 
 	&:after {
 		content: '';
 		position: absolute;
-		inset: 0;
-		clip-path: inset(calc(100% - 2px) 0 0 0);
-		background: $main-gradient;
-		background-size: 200% 100%;
-		background-position: 100% 0;
 		z-index: -1;
+		left: 0;
+		bottom: 0;
+		width: 100%;
+		height: 2px;
+		background: $main-gradient;
+		background-size: 250% 100%;
+		background-position: 100% 0;
+		box-shadow: 0 1px 5px rgba(#000000, 0.38);
 		transition:
-			clip-path $transition-s,
 			height $transition-s,
 			background-size $transition-s,
 			background-position $transition-s,
@@ -116,7 +112,7 @@
 		&:after {
 			background-size: 100% 100%;
 			background-position: 0 0;
-			clip-path: inset(0 0 0 0);
+			height: 100%;
 		}
 	}
 
@@ -211,7 +207,7 @@
 
 		// .mobile-menu__inner
 		&__inner {
-			padding: 100px 0 50px;
+			padding: 90px 0 50px;
 			margin: auto;
 			flex-shrink: 0;
 		}
