@@ -8,14 +8,14 @@
 $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 
 .projects-container {
-	padding-top: 50px;
+	padding-top: 45px;
 	padding-bottom: 120px;
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
 	gap: 50px;
 
 	@include tabletSmall {
-		padding-top: 40px;
+		padding-top: 30px;
 		grid-template-columns: 100%;
 		gap: 40px;
 	}
