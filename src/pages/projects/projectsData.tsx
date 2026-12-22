@@ -20,7 +20,7 @@ const projectsData = [
 		year: '🧠',
 		description:
 			'Cross-industry startups. Modular SPA with animated routing. Multilingual Markdown rendering with dynamic table of contents. Interactive Canvas 2D brush-reveal effects. Cloudflare Functions. UI/UX design.',
-		skills: ['React', 'TypeScript', 'Canvas API', 'SCSS', 'i18n', 'PWA', 'Cloudflare', 'UI/UX'],
+		skills: ['React', 'TypeScript', 'SCSS', 'Canvas API', 'i18n', 'UI/UX'],
 		alt: 'Media Ecosystem startup concept preview — Another Dimension Universe Vision by Olexander Buhowski',
 	},
 
