@@ -15,7 +15,7 @@
 		z-index: 20;
 		background-color: #111111;
 		border-bottom: 1px solid #4e5d69;
-		box-shadow: 0 4px 12px rgba(#111111, 0.8);
+		box-shadow: 0 4px 12px rgba(#000000, 0.76);
 		padding: 6px 15px;
 		font-family: $LouisGeorgeCafBold;
 		letter-spacing: 0.8px;
@@ -29,25 +29,22 @@
 	// .resume__btn
 	&__btn {
 		background: $main-gradient;
-		padding: 9px 32px;
+		padding: 10px 26px;
 		font-size: 16px;
 		letter-spacing: 1.4px;
 		display: inline-flex;
 		align-items: center;
 		text-align: center;
 		justify-content: center;
-		gap: 9px;
+		gap: 8px;
 		border-radius: 100px;
-		box-shadow: 0 2px 6px rgba($blue-main, 0.38);
 		text-shadow: nav-text-shadow();
 		transition:
 			color $transition-s,
-			box-shadow $transition-s,
 			transform $transition-s;
 
 		&:hover {
 			color: $h1-color;
-			box-shadow: 0 2px 6px rgba($h1-color, 0.42);
 		}
 
 		&:active {
@@ -78,7 +75,7 @@
 
 	// .resume__frame
 	&__frame {
-		padding-top: 51px;
+		padding-top: 54px;
 		display: block;
 		width: 100%;
 		height: 100dvh;
