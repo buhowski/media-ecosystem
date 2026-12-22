@@ -106,7 +106,7 @@
 		background: $main-gradient;
 		background-size: 250% 100%;
 		background-position: 100% 0;
-		box-shadow: 0 1px 4px rgba(#000000, 0.32);
+		box-shadow: 0 1px 4px rgba(#000000, 0.26);
 		transition:
 			height $transition-s,
 			background-size $transition-s,
@@ -121,7 +121,7 @@
 			background-size: 100% 100%;
 			background-position: 0 0;
 			height: 100%;
-			box-shadow: 0 2px 8px rgba(#000000, 0.32);
+			box-shadow: 0 2px 8px rgba(#000000, 0.2);
 		}
 	}
 
