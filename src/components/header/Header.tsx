@@ -44,7 +44,7 @@ const Header = () => {
 	const linksData = [
 		{
 			pageLink: pathToVision,
-			pageName: `Universe`,
+			pageName: `Ventures`,
 			activeClass: isActive ? 'active' : '',
 		},
 		{

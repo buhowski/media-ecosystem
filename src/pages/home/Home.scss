@@ -85,8 +85,8 @@
 		}
 
 		@include mobile {
-			font-size: 21px;
-			letter-spacing: 1.3px;
+			font-size: 22px;
+			letter-spacing: 1.2px;
 		}
 
 		@include mobileSmall {
@@ -106,14 +106,14 @@
 					width: 0;
 					align-self: stretch;
 					border-left: 1px solid currentColor;
-					opacity: 0.48;
+					opacity: 0.5;
 
 					@include tablet {
 						margin-inline: 14px;
 					}
 
 					@include mobile {
-						margin-inline: 11px;
+						margin-inline: 10px;
 					}
 				}
 			}

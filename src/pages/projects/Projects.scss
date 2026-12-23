@@ -137,6 +137,12 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 			aspect-ratio: 16 / 10;
 		}
 
+		&:hover {
+			~ .project-description .project-description__name span {
+				color: $h1-color;
+			}
+		}
+
 		&__img {
 			display: block;
 			width: 100%;
@@ -237,6 +243,7 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 			padding-block: 7px 6px;
 			max-width: 66px;
 			overflow: hidden;
+			flex-shrink: 0;
 
 			svg {
 				width: 16px;

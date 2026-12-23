@@ -52,7 +52,7 @@
 
 	.contact-menu {
 		justify-content: center;
-		gap: 14px;
+		gap: 16px;
 
 		@include mobile {
 			gap: 12px;
@@ -166,10 +166,11 @@
 
 	.copyright-text {
 		overflow: hidden;
-		border-right: 2px solid $blue-main;
+		border-right: 1px solid $blue-main;
 		white-space: nowrap;
 		margin: auto;
 		width: 0;
+		padding-right: 1px;
 
 		&.is-visible {
 			animation:
