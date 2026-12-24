@@ -175,7 +175,7 @@
 		}
 
 		.nav-link {
-			min-width: 215px;
+			min-width: 210px;
 			background: $bg-darker;
 			border: $bdr-darkest;
 			box-shadow: 0 2px 3px rgba(#000000, 0.4);
@@ -216,7 +216,7 @@
 
 		// .mobile-menu__inner
 		&__inner {
-			padding: 90px 0 50px;
+			padding: 90px 0 60px;
 			margin: auto;
 			flex-shrink: 0;
 		}
