@@ -125,25 +125,12 @@ $burger-transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 	}
 }
 
-// TEXT DATA DARK DESIGN
-
-// Text Link Hover
-@mixin hover-text-link {
-	color: $h1-color;
-	border-color: currentColor;
-	background-color: rgba(#000000, 1);
-
-	&::after {
-		opacity: 1;
-	}
-}
-
 @mixin link-after-icon(
 	$icon,
 	$size: 16px,
 	$margin-inline: 8px 14px,
 	$transform: none,
-	$opacity: 0.68,
+	$opacity: 0.7,
 	$color: currentColor
 ) {
 	&::after {

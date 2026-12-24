@@ -17,6 +17,12 @@
 	}
 }
 
+// Text Link Hover
+@mixin hover-text-link {
+	color: $h1-color;
+	border-color: rgba($h1-color, 0.5);
+}
+
 @mixin title-style {
 	font-family: $font-raleway;
 	font-weight: 600;
@@ -354,10 +360,10 @@
 		padding-left: 14px;
 		margin: 0 3px;
 		color: $link-color;
-		border: 1px solid rgba($link-color, 0.4);
-		background-color: rgba(#000000, 0.5);
+		background-color: rgba(#000000, 0.28);
+		border: 1px solid rgba($link-color, 0.34);
+		box-shadow: 0 2px 6px rgba(#000000, 0.28);
 		overflow: hidden;
-		box-shadow: 0 2px 8px rgba(#000000, 0.28);
 		transition: $transition-s;
 
 		@include desktop-hover {

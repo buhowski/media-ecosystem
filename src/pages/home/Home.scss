@@ -102,11 +102,11 @@
 					content: '';
 					flex-shrink: 0;
 					display: block;
-					margin-inline: 17px;
+					margin-inline: 18px;
 					width: 0;
 					align-self: stretch;
 					border-left: 1px solid currentColor;
-					opacity: 0.5;
+					opacity: 0.4;
 
 					@include tablet {
 						margin-inline: 14px;
