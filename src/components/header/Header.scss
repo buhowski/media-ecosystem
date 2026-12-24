@@ -40,7 +40,7 @@
 	}
 
 	&__tag {
-		color: $blue-main;
+		color: $accent-color;
 	}
 }
 
@@ -264,7 +264,7 @@
 			}
 
 			&:before {
-				background-color: $blue-main;
+				background-color: $accent-color;
 				box-shadow: $box-shadow-main;
 				animation: menuAnim $transition-l ease;
 			}

@@ -14,9 +14,9 @@ $transition-s: 0.24s;
 $transition-l: 0.3s;
 
 // Colors
-$blue-light: #36a1f3;
-$blue-main: #1a6fd6;
-$blue-deep: #0f437b;
+$accent-color: #1a6fd6;
+$accent-light: adjust-color($accent-color, $hue: -5deg, $saturation: 10%, $lightness: 12%);
+$accent-dark: adjust-color($accent-color, $saturation: 2%, $lightness: -20%);
 
 $bg-main: #202020;
 $bg-darker: #1a1a1a;
@@ -27,11 +27,11 @@ $light-color: #f3f3f3;
 
 $subtitle-color: #879494;
 $h1-color: #f6b96f;
-$h2-color: #82aad0;
+$h2-color: mix(#ffffff, desaturate($accent-color, 34%), 38%);
 $h3-color: #dab1ab;
 
 $text-color: #dfdfdf;
-$link-color: #55aadd;
+$link-color: adjust-color($accent-color, $hue: -8deg, $saturation: -12%, $lightness: 13%);
 $bold-color: $body-color;
 
 $nav-title: #889ab1;
@@ -43,15 +43,15 @@ $bdr-darker: 1px solid mix(#ffffff, $bg-darker, 9%);
 $bdr-darkest: 1px solid mix(#ffffff, $bg-darkest, 11%);
 
 $box-shadow-main:
-	inset 10px 15px 35px $blue-deep,
-	inset -15px -15px 35px $blue-main;
+	inset 10px 15px 35px $accent-dark,
+	inset -15px -15px 35px $accent-color;
 
 // Text Container
 $section-width: 920px;
 
 $main-gradient:
-	radial-gradient(ellipse at 80% 80%, rgba($blue-light, 0.42) 0%, transparent 68%),
-	linear-gradient(145deg, $blue-deep 0%, $blue-main 100%);
+	radial-gradient(ellipse at 80% 80%, rgba($accent-light, 0.42) 0%, transparent 68%),
+	linear-gradient(145deg, $accent-dark 0%, $accent-color 100%);
 
 // Reusable vars
 @import './css-variables';

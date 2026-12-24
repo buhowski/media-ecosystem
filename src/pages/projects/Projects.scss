@@ -86,7 +86,7 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 		left: 5px;
 		width: calc(100% - 10px);
 		height: calc(100% - 10px);
-		background: linear-gradient(145deg, rgba($blue-light, 0.88), rgba($blue-deep, 0.9));
+		background: linear-gradient(145deg, rgba($accent-light, 0.88), rgba($accent-dark, 0.9));
 		border-radius: var(--radius);
 		transition:
 			transform $transition-l,
@@ -304,7 +304,7 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 				@include link-after-icon(
 					url('../assets/svg/arrow-external.svg'),
 					$size: 14px,
-					$margin-inline: 8px 0,
+					$margin-inline: 6px 0,
 					$transform: translateY(1px)
 				);
 			}

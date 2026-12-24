@@ -166,7 +166,7 @@
 
 	.copyright-text {
 		overflow: hidden;
-		border-right: 1px solid $blue-main;
+		border-right: 1px solid $accent-color;
 		white-space: nowrap;
 		margin: auto;
 		width: 0;
@@ -357,7 +357,7 @@
 		border: 1px solid rgba($link-color, 0.4);
 		background-color: rgba(#000000, 0.5);
 		overflow: hidden;
-		box-shadow: 0 2px 15px rgba(#000, 0.3);
+		box-shadow: 0 2px 8px rgba(#000000, 0.28);
 		transition: $transition-s;
 
 		@include desktop-hover {

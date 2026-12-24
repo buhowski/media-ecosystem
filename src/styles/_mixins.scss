@@ -31,7 +31,7 @@ $burger-transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 	$burger-width: 40px,
 	$burger-height: 25px,
 	$border-width: 3px,
-	$color: $blue-main
+	$color: $accent-color
 ) {
 	width: $burger-width;
 	height: $burger-height;
@@ -142,7 +142,7 @@ $burger-transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 	$icon,
 	$size: 16px,
 	$margin-inline: 8px 14px,
-	$transform: translateY(-0.5px),
+	$transform: none,
 	$opacity: 0.68,
 	$color: currentColor
 ) {
