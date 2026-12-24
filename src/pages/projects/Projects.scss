@@ -300,7 +300,7 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 				@include link-after-icon(
 					url('../assets/svg/arrow-external.svg'),
 					$size: 14px,
-					$margin-inline: 6px 0,
+					$margin: 6px 0,
 					$transform: translateY(1px)
 				);
 			}

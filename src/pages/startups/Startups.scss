@@ -357,12 +357,12 @@
 		width: fit-content;
 		max-width: calc(100% - 6px);
 		border-radius: 100px;
-		padding-left: 14px;
+		padding-left: 15px;
 		margin: 0 3px;
 		color: $link-color;
-		background-color: rgba(#000000, 0.28);
-		border: 1px solid rgba($link-color, 0.34);
-		box-shadow: 0 2px 6px rgba(#000000, 0.28);
+		background-color: rgba(#000000, 0.3);
+		border: 1px solid rgba($link-color, 0.38);
+		box-shadow: 0 1px 6px rgba(#000000, 0.3);
 		overflow: hidden;
 		transition: $transition-s;
 

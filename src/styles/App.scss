@@ -78,7 +78,7 @@ $start-height: 18px;
 		inset: 0;
 		z-index: 1000;
 		pointer-events: none;
-		clip-path: inset(calc(100% - $start-height) 50% 0 50% round 99px);
+		clip-path: inset(100% 50% 0 50% round 99px);
 		background:
 			radial-gradient(ellipse at 50% 50%, rgba($accent-light, 0.26) 0%, transparent 50%),
 			linear-gradient(145deg, $accent-color 0%, $accent-dark 100%);
