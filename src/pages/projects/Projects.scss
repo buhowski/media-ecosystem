@@ -69,10 +69,6 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 			transform: translateY(0);
 		}
 
-		.project-description__name {
-			color: $link-color;
-		}
-
 		.project-description__name span {
 			animation: LowLine 0.6s infinite;
 		}
@@ -138,8 +134,8 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 		}
 
 		&:hover {
-			~ .project-description .project-description__name span {
-				color: $h1-color;
+			~ .project-description .project-description__name {
+				color: $link-color;
 			}
 		}
 
@@ -195,8 +191,8 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 			gap: 6px;
 
 			&:hover {
-				.project-description__name span {
-					color: $h1-color;
+				.project-description__name {
+					color: $link-color;
 				}
 			}
 		}
