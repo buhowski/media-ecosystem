@@ -16,15 +16,15 @@
 
 .name-container {
 	align-self: center;
-	margin: -140px 0 35px;
+	margin: -150px 0 35px;
 	width: 40%;
 
 	@media screen and (min-width: 851px) and (max-height: 630px) {
-		margin-top: -50px;
+		margin-top: -60px;
 	}
 
 	@include heightTopMinMax {
-		margin-top: -50px;
+		margin-top: -60px;
 	}
 
 	@include tabletSmall {
@@ -44,7 +44,7 @@
 
 		@include tabletBig {
 			font-size: 80px;
-			margin-bottom: 28px;
+			margin-bottom: 25px;
 		}
 
 		@include tablet {
@@ -106,7 +106,7 @@
 					width: 0;
 					align-self: stretch;
 					border-left: 1px solid currentColor;
-					opacity: 0.5;
+					opacity: 0.48;
 
 					@include tablet {
 						margin-inline: 14px;
