@@ -34,10 +34,10 @@ const TableOfContent: React.FC<TocProps> = ({
 
 	const tocErrorText = (
 		<p className='toc-message'>
-			<span>Oops</span>
-			<span className='toc-message__text'>content not found</span>
+			<span className='toc-message__text'>Content Failed</span>
+
 			<button type='button' className='toc-message__btn' onClick={handleRetry}>
-				Wake up neo
+				Reload
 			</button>
 		</p>
 	);
