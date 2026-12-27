@@ -288,36 +288,27 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 			display: flex;
 			flex-wrap: wrap;
 			gap: 6px;
-			margin-bottom: 30px;
+			margin-bottom: 40px;
 		}
 
 		// .project-description__actions
 		&__actions {
 			display: flex;
-			gap: 16px;
-
-			a {
-				@include link-after-icon(
-					url('../assets/svg/arrow-external.svg'),
-					$size: 14px,
-					$margin: 6px 0,
-					$transform: translateY(1px)
-				);
-			}
+			gap: 14px;
 		}
 
 		// .project-description__action
 		&__action {
 			width: 50%;
-			padding: 9px 14px;
+			padding: 10px 14px;
 			border: 1px solid rgba($link-color, 0.4);
-			border-radius: 8px;
-			background: rgba($link-color, 0.08);
+			border-radius: 100px;
+			background: rgba($link-color, 0.12);
 			color: $link-color;
 			text-align: center;
 			font-family: $LouisGeorgeCafBold;
-			font-size: 14px;
-			letter-spacing: 0.08em;
+			font-size: 15px;
+			letter-spacing: 0.1em;
 			transition:
 				box-shadow $transition-s,
 				background-color $transition-s,
@@ -325,10 +316,20 @@ $transition-function: cubic-bezier(0.2, 0.75, 0.25, 1);
 				color $transition-s,
 				transform $transition-s;
 
+			@include link-after-icon(
+				url('../assets/svg/arrow-external.svg'),
+				$size: 12px,
+				$svg-margin: 7px
+			);
+
+			&--code {
+				@include link-after-icon(url('../assets/svg/code.svg'), $size: 14px, $svg-margin: 7px);
+			}
+
 			&:hover {
 				transform: translateY(-4px);
 				border-color: rgba($link-color, 0.72);
-				background-color: rgba($link-color, 0.18);
+				background-color: rgba($link-color, 0.2);
 				box-shadow: 0 0 0 3px rgba($link-color, 0.08);
 				color: $light-color;
 			}

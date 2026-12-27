@@ -74,7 +74,7 @@ const Projects = () => {
 												href={urlCode}
 												target='_blank'
 												rel='noopener noreferrer'
-												className='project-description__action'
+												className='project-description__action project-description__action--code'
 											>
 												Code
 											</a>

@@ -21,6 +21,8 @@
 @mixin hover-text-link {
 	color: $h1-color;
 	border-color: rgba($h1-color, 0.5);
+	transform: translateY(-3px);
+	box-shadow: 0 2px 8px rgba(#000000, 0.52);
 }
 
 @mixin title-style {
@@ -357,7 +359,6 @@
 		width: fit-content;
 		max-width: calc(100% - 6px);
 		border-radius: 100px;
-		padding-left: 15px;
 		margin: 0 3px;
 		color: $link-color;
 		background-color: rgba(#000000, 0.3);
@@ -366,6 +367,12 @@
 		overflow: hidden;
 		transition: $transition-s;
 
+		@include link-after-icon(url('../assets/svg/arrow-local.svg'), $size: 12px);
+
+		&[href^='http'] {
+			@include link-after-icon(url('../assets/svg/arrow-external.svg'));
+		}
+
 		@include desktop-hover {
 			@include hover-text-link;
 		}
@@ -373,13 +380,6 @@
 		&:active {
 			@include hover-text-link;
 			@include active-press;
-		}
-
-		// icon for links
-		@include link-after-icon(url('../assets/svg/arrow-local.svg'), $size: 13px);
-
-		&[href^='http'] {
-			@include link-after-icon(url('../assets/svg/arrow-external.svg'));
 		}
 
 		span {
@@ -449,6 +449,7 @@
 @mixin btn-more_hover {
 	background-color: rgba(#000000, 0.28);
 	box-shadow: 0 5px 18px rgba(#000, 0.5);
+	transform: translateY(-4px);
 
 	&::before,
 	&::after {

@@ -126,27 +126,27 @@ $burger-transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @mixin link-after-icon(
-	$icon,
-	$size: 15px,
-	$margin: 8px 15px,
-	$transform: none,
-	$opacity: 0.8,
+	$icon: url('../assets/svg/arrow-external.svg'),
+	$size: 13px,
+	$padding-inline: 14px,
+	$svg-margin: 9px,
+	$opacity: 0.82,
 	$color: currentColor
 ) {
+	padding-inline: $padding-inline;
+
 	&::after {
 		content: '';
 		display: inline-block;
-		flex-shrink: 0;
+		white-space: nowrap;
 		line-height: 1;
 		width: $size;
 		height: $size;
-		margin-inline: $margin;
-		transform: $transform;
+		margin-left: $svg-margin;
 		background-color: $color;
 		mask: $icon no-repeat center / contain;
 		-webkit-mask: $icon no-repeat center / contain;
 		opacity: $opacity;
-		transition: opacity $transition-s;
 	}
 }
 
